@@ -19,7 +19,7 @@ _____
 
 ## Why it drives retention
 
-This mechanic brings FinWise users back because cash-flow oversight naturally follows a weekly rhythm for small and medium-sized enterprises, and pairing that cadence with a Streak Counter turns a helpful check-in into an ongoing habit reinforced by loss aversion. Each week users see updated cash flow, catch risks early, and invest small updates—such as syncing fresh data, reviewing flagged alerts, and tuning thresholds—that make future forecasts more accurate and raise the cost of dropping off when the reverse trial ends. At the same time, holding retention over a full year requires strong initial problem fit and ongoing value beyond the trial itself, so the habit should stay anchored to concrete weekly cash-flow findings and collaborative workflows rather than relying on the counter alone.
+This mechanic brings FinWise users back because cash-flow oversight naturally follows a weekly rhythm for small and medium-sized enterprises, and pairing that cadence with a Streak Counter turns a helpful check-in into an ongoing habit reinforced by loss aversion. Each week users see updated cash flow, catch risks early, and invest small updates—such as syncing fresh data, reviewing flagged alerts, and tuning thresholds—that make future forecasts more accurate and raise the cost of dropping off when the reverse trial ends. At the same time, holding retention over a full year requires strong initial problem fit and ongoing value beyond the trial itself, so the habit should stay anchored to concrete weekly cash-flow findings and collaborative workflows rather than relying on the counter alone
 
 _____
 
